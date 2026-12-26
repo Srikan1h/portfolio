@@ -1,10 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Archive | Sai Srikanth</title>
+  <title>Archive - Sai Srikanth</title>
+  <link rel="icon" type="image/png" href="/sai.png">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+    crossorigin="anonymous"></script>
 
   <style>
     * {
@@ -14,33 +23,43 @@
     body {
       margin: 1em auto;
       width: 90%;
-      max-width: 40em;
+      max-width: 38em;
       font: .95em/1.5 Helvetica, Arial, sans-serif;
       min-height: calc(100vh - 2em);
       display: flex;
       flex-direction: column;
     }
 
-    h1, h2, h3 {
-      line-height: 1.25;
+
+    h1,
+    h2,
+    h3 {
+      line-height: .7;
+      margin: 1em 0;
+
     }
 
-    h1 {
-      margin-bottom: 1.2em;
+
+    div.title {
+      font-weight: bold;
     }
 
-    h2 {
-      font-size: 1em;
-      margin-top: 2em;
-      margin-bottom: .5em;
+    a {
+      text-decoration: none;
     }
 
     p {
-      margin: 1em 0;
+      margin: 0 0 1.25em 0;
+    }
+
+    ul {
+      padding: 0;
+      margin: 0;
     }
 
     li {
-      margin: 1em auto;
+      list-style: none;
+      margin: 1em 0;
       line-height: 1.5;
     }
 
@@ -56,7 +75,7 @@
     @media (max-width: 600px) {
       body {
         width: calc(100% - 2em);
-        margin: 1.5em auto;
+        margin: 1.5em auto 0 auto;
         font-size: .9em;
         min-height: calc(100vh - 3em);
       }
@@ -79,7 +98,7 @@
 <body>
 
   <header>
-    <h1>Archive</h1>
+    <h2 class="fw-bold">Archive</h2>
   </header>
 
   <p>
@@ -87,94 +106,110 @@
     that have shaped my interests so far.
   </p>
 
-  <h2>2020</h2>
+  <h3>2020</h3>
 
   <p>
-    Started learning to code, writing programs on my phone through
+    - Started learning to code, writing programs on my phone through
     online compilers before I had a laptop. I began exploring
     web development soon after.
   </p>
 
-  <h2>2021</h2>
+  <h3>2021</h3>
 
   <p>
-    Started <a href="https://mathelogy.netlify.app/">Mathelogy</a>
+    - Started <a href="https://mathelogy.netlify.app/">Mathelogy</a>
     during the COVID-19 lockdown, sharing CBSE Mathematics notes and
     resources. It reached over 200 students across multiple schools.
   </p>
 
-  <h2>2022</h2>
+  <h3>2022</h3>
 
   <p>
-    Won the <a href="https://www.sih.gov.in/">Smart India Hackathon Junior</a>,
-    a national-level competition.
+    - Won the <a href="https://www.sih.gov.in/">Smart India Hackathon</a>,
+    A major nationwide open-innovation program in India for students to solve real-world problems, reporting over 1.8
+    million participating students across more than 9,400 institutes.
   </p>
 
-  <h2>2023</h2>
+  <h3>2023</h3>
 
   <p>
-    Joined <a href="https://www.linkedin.com/company/jezhtech">Jezh Technologies</a>
+    - Joined <a href="https://www.linkedin.com/company/jezhtech">Jezh Technologies</a>
     as a founding engineer. Worked on an education platform for Dakshin
     Sahodaya, a consortium of over 150 schools across South Tamil Nadu.
   </p>
 
-  <h2>2024</h2>
+  <h3>2024</h3>
 
-  <p>
-    Won first place at the Techradiance Innovation Challenge,
-    held as part of <a href="https://techfest.org/">Techfest, IIT Bombay</a>.
+
+  - Won first place at the Techradiance Innovation Challenge,
+  held as part of <a href="https://techfest.org/">Techfest, IIT Bombay</a>.
+
+  [My school funded our travel to IIT Bombay for the competition, and we made quite a trip out of it. Got to explore
+  Navi Mumbai, visit the Gateway of India, take a stroll along Marine Drive, stop by the ISKCON temple, and wander
+  around Vile Parle. Honestly, the competition was just one part of it. Had an absolute blast with my team, and it's
+  definitely one of those experiences I'll look back on fondly!]
+
   </p>
 
-  <h2>2025</h2>
+
+
+
+  <h3>2025</h3>
 
   <p>
-    Began my undergraduate degree in Computer Science at
+    - Began my undergraduate degree in Computer Science at
     <a href="https://www.srmist.edu.in/">SRM Institute of Science and Technology</a>,
     Kattankulathur.
   </p>
 
   <p>
-    Placed third at HackGenix 2025, a national-level hackathon.
+    - Secured second runner-up at HackGenix 2025, a national-level hackathon organised by Sathyabama University.
+
+    [Took part just a month into college, teaming up with a couple of seniors I had connected with on my own. A pretty
+    great way to kick off my college journey!]
   </p>
 
-  <h2>2026</h2>
+  <h3>2026</h3>
 
   <p>
-    During the summer of my freshman year, I joined the Signal Processing
+    - During the summer of my freshman year, I joined the Signal Processing
     and Machine Learning (SPML) Lab at
     <a href="https://www.nitk.ac.in/">NITK Surathkal</a> as a research
     intern under Dr. A. V. Narasimhadhan, Associate Professor.
     My work focused on Deep Image Prior-based restoration of historical
-    Tamil palm-leaf manuscripts.
+    Tulu palm-leaf manuscripts.
   </p>
 
   <p>
-    Joined <a href="https://nexttechlab.in/">Next Tech Lab</a> at SRM
-    and became an Associate in Norman Lab.
+    - Selected as an Associate in the Norman Lab at <a href="https://nexttechlab.in/">Next Tech Lab</a>. [ which is
+    India's
+    first student-run research laboratory recognized by the Wharton-QS Reimagine Education Awards]
   </p>
 
   <p>
-    Worked with the Windows engineering team at
+    - Worked with the Windows engineering team at
     <a href="https://www.twinly.tech/">Twinly</a>, developing repository
     analysis and Git automation workflows for its AI desktop agent.
   </p>
 
   <p>
-    Won Digithon 3.0.
+    - Won 1st place in Digithon 3.0, organised by Department of Computational Intelligence, SRM IST.
+
   </p>
 
   <p>
-    Became Syndicate of Norman Lab at Next Tech Lab.
+    - Promoted to Syndicate of Norman Lab at Next Tech Lab, contributing to research initiatives and overall lab
+    coordination.
   </p>
 
   <footer class="footer">
     <p>
-      <a href="/">home</a> ·
-      <a href="/archive.html">archive</a> ·
-      <a href="https://capital.kanth.in">kanth capital</a> ·
-      <a href="https://krama.kanth.in">krama</a>
+      <a href="/">Home</a> ·
+      <a href="/projects.html">Projects</a> ·
+      <a href="https://capital.kanth.in">Kanth Capital</a>
     </p>
   </footer>
 
 </body>
+
 </html>
