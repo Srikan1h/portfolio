@@ -57,32 +57,26 @@
             margin: 0 0 1.25em 0;
         }
 
-        ul {
-            padding: 0;
-            margin: 0;
-        }
 
         li {
-            list-style: none;
+            list-style: square;
             margin: 1em 0;
             line-height: 1.5;
         }
 
         .footer {
             margin-top: auto;
-            padding-top: 2em;
         }
 
-        .footer p {
-            margin-bottom: 0;
-        }
 
         /* Responsive adjustments */
         @media (max-width: 600px) {
             body {
                 width: calc(100% - 2em);
-                margin: 1.5em auto 0 auto;
+                margin: 1.5em auto;
                 font-size: .9em;
+                min-height: calc(100vh - 3em);
+                min-height: calc(100dvh - 3em);
             }
 
             h1 {
@@ -104,12 +98,13 @@
 
 
     <section>
-        <p>A collection of things I've built (all on <a href="https://github.com/srikan1h">GitHub</a>)</p>
+        <p>A collection of things I've built (all on <a href="https://github.com/srikan1h">GitHub</a>)
+        </p>
         <ul>
-            <li>- Krama</li>
-            <li>- Clipden</li>
-            <li>- AVKonnect</li>
-            <li>- Mathelogy</li>
+            <li>Krama</li>
+            <li>Clipden</li>
+            <li>AVKonnect</li>
+            <li>Mathelogy</li>
         </ul>
     </section>
 
